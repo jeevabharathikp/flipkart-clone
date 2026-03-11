@@ -1,0 +1,106 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+}
+
+.heading{
+    background-color: #4CAF50;
+    color: cornsilk;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.navbar{
+    background-color: #343a40;
+    display: flex;
+    gap: 30px;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+
+}
+
+.box1{
+    box-shadow: 0 6px 18px rgba(0, 0,0,0.15);
+    color: #007bff;
+    border-radius: 5px;
+    max-width: 1000px;
+    height: 150px;
+    font-size: larger;
+    background-color: white;
+    margin: 100px;
+    margin-top: 2px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+h2{
+    margin: 10px;
+    margin-top: 20px;
+    padding-top: 50px
+}
+.content{
+    color: black;
+    margin: 10px;
+}
+
+.box2{
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    color: #007bff;
+    max-width: 1000px;
+    font-size: larger;
+    background-color: white;
+    margin: 100px;
+    height: 280px;
+    margin-top: auto;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.head1{
+    background-color: darkgray;
+}
+
+table{
+    margin: 10px;
+}
+
+.speakers{
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    color: #007bff;
+    max-width: 1000px;
+    font-size: larger;
+    background-color: white;
+    margin: 100px;
+    height: 300px;
+    margin-top: auto;
+}
+ a{
+    margin: 10px;
+ }
+
+ .contact_us{
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    color: #007bff;
+    max-width: 1000px;
+    font-size: larger;
+    background-color: white;
+    margin: 100px;
+    height: 300px;
+    margin-top: auto;
+
+ }
+
+
+ .contact_us  a {
+    margin: 10px;
+ }
+ }
+
+ .button{
+    width: 800px;
+    background-color: #007bff;;
+ }

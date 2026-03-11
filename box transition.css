@@ -1,0 +1,22 @@
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    text-align: center;
+    margin-top: 20%;
+    margin-bottom: 20%;
+    margin-left: 50%;
+    margin-right: 50%;    
+    transition-property: transform;
+    transition-duration: 1s;
+    transition-timing-function: ease-out;
+    transition-delay: 0s;   
+    transition: all 1s ease-in-out;
+}
+
+.box:hover{
+    transform: rotate(145deg);
+    background-color: red;
+    scale: 2;
+}

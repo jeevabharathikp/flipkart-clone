@@ -1,0 +1,23 @@
+*{
+    background-color: black;
+    color: white ;
+}
+
+.navbar{
+    background-color: rgb(15, 17, 17);
+    justify-content: center;
+    height: 70px;
+}
+
+
+a{
+    gap: 50px;
+    padding: 10px;
+    background-color: rgb(15, 17, 17);
+    padding-bottom: 20px;
+}
+
+.profile{
+    width: 40px;
+    height: 40px;
+}

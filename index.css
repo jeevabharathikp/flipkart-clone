@@ -1,0 +1,14 @@
+.navbar{
+    color: white;
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    padding: 5px;
+    padding-left: 20px;
+}
+
+.btn{
+    text-align: right;
+    padding: 25px;
+    
+}

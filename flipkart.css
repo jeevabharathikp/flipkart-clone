@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    background-color: gainsboro;
+}
+
+.navbar{
+    display: flex;
+    background-color: #2d5897;
+    align-items: center;
+    gap: 30px;
+}
+
+.search{
+    width: 600px;
+    height: 70%;
+    padding: 10px;
+    height: 10px;
+    background-color: white;
+}
+
+button{
+    width: 120px;
+    color: blue;
+    font-weight: 200px;
+    height: 30px;
+    padding: 6px 15px;
+}
+
+a{
+    justify-content: space-between;
+    background-color: #2d5897;
+    color: white;
+    gap: 20px;
+    justify-content: flex-end;
+}
+
+.slide_1{
+    width: 20px;
+    height: 10px;
+    padding: 70px;
+    border-radius: 30px;
+    display: flex;
+    gap: 30px;
+}
+
+.subItems{
+    display: flex;
+    gap: 40px;
+    padding: 15px;
+    text-align: center;
+}
